@@ -1,0 +1,4 @@
+{"ts":"2026-07-01T04:02:37.475Z","session":"20260701-040237","kind":"server_start","data":{"port":5500,"host":"0.0.0.0","root":"c:\\Users\\Yash Srivastava\\Desktop\\portfolio(manas shrivastav)","https":false,"live_reload":true}}
+{"ts":"2026-07-01T04:02:38.576Z","session":"20260701-040237","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":0}}
+{"ts":"2026-07-01T04:02:38.863Z","session":"20260701-040237","kind":"http_request","data":{"method":"GET","path":"/favicon.ico","status":404,"duration_ms":1}}
+{"ts":"2026-07-01T04:02:38.968Z","session":"20260701-040237","kind":"ws_connect","data":{"client_id":"c0","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0","viewport":[594,830]}}

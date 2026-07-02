@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /MediaBox [0 0 595.27 841.89] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 977 >>
+stream
+BT
+/F1 22 Tf
+50 780 Td
+(MANAS SHRIVASTAV) Tj
+/F2 11 Tf
+0 -25 Td
+(Computer Science & Engineering Student | Future AI Engineer) Tj
+0 -20 Td
+(Email: manasshrivastav59@gmail.com | Phone: +91 76889 59421) Tj
+0 -15 Td
+(LinkedIn: https://www.linkedin.com/in/manas-shrivastav-8a19313bb) Tj
+0 -15 Td
+(Location: 10/06 Pratap Nagar, Sanganer, Jaipur, Rajasthan, India) Tj
+/F1 14 Tf
+0 -35 Td
+(Education) Tj
+/F2 11 Tf
+0 -20 Td
+(Arya College of Engineering, Jaipur) Tj
+0 -15 Td
+(B.Tech in Computer Science Engineering | CGPA: 8.2 | 2025 - 2029) Tj
+0 -20 Td
+(Schooling) Tj
+0 -15 Td
+(High School / Schooling completed in 2025) Tj
+/F1 14 Tf
+0 -35 Td
+(Academic Projects) Tj
+/F2 11 Tf
+0 -20 Td
+(Jana AI - Personal Life AI Assistant (Python, OpenAI)) Tj
+0 -15 Td
+(- Voice-enabled AI assistant for automation, searches, and natural responses.) Tj
+0 -20 Td
+(Learning Roadmap Path Generator (RAG, LangChain, LLMs)) Tj
+0 -15 Td
+(- Generates custom roadmaps based on textbooks and student goals.) Tj
+ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000360 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+1388
+%%EOF

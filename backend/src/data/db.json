@@ -1,0 +1,262 @@
+{
+  "users": [
+    {
+      "_id": "u1",
+      "username": "admin",
+      "password": "$2a$10$s3AZ1BmbjCmChTiahFOiAOKuXvo2lsevDzYwN/yFNxTza1ILhVWy."
+    }
+  ],
+  "about": {
+    "bioText": "Hello! I am Manas Shrivastav, a passionate B.Tech 2nd Year Computer Science Engineering student.",
+    "currentFocus": "Currently, I am improving my skills in Python, JavaScript, Full Stack Development, and AI.",
+    "resumeUrl": ""
+  },
+  "projects": [
+    {
+      "_id": "p1",
+      "title": "Jana AI — Personal Life AI Assistant",
+      "description": "Jana AI is my personal voice-enabled AI assistant designed to make everyday life easier. It understands voice commands, responds naturally, performs smart tasks, and acts as an intelligent digital companion. Inspired by modern conversational AI, it provides interactive vocal responses and digital automation.",
+      "keyFeatures": [
+        "Natural voice conversation with active speech recognition",
+        "Text-to-Speech vocal output using custom synthesizers",
+        "Web and system automation (open websites, search Google, search Wikipedia)",
+        "Media player features (play music, fetch date/time)",
+        "OpenAI API integrations for natural, human-like answers",
+        "Personalized user interaction with customized templates"
+      ],
+      "technologies": [
+        "Python",
+        "SpeechRecognition",
+        "pyttsx3",
+        "Wikipedia API",
+        "OpenAI API",
+        "JavaScript",
+        "Node.js"
+      ],
+      "githubLink": "https://github.com/manas-shrivastav/jana-ai",
+      "liveDemoLink": "https://jana-ai-demo.netlify.app",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+      "isFeatured": true,
+      "createdAt": "2026-07-01T04:34:46.595Z"
+    },
+    {
+      "_id": "p2",
+      "title": "Personalized Learning Path Gen",
+      "description": "Developed an AI system that generates personalized learning paths using Retrieval-Augmented Generation (RAG) and Large Language Models to recommend educational resources based on students' needs.",
+      "keyFeatures": [
+        "Vector database integration for retrieval of textbooks & learning content",
+        "Custom roadmap planner layout based on students' target skills",
+        "Integration with open-source LLMs (Llama-3/Mistral)"
+      ],
+      "technologies": [
+        "Python",
+        "LangChain",
+        "ChromaDB",
+        "HuggingFace",
+        "Streamlit"
+      ],
+      "githubLink": "https://github.com/manas-shrivastav/rag-learning-path",
+      "liveDemoLink": "",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80",
+      "isFeatured": false,
+      "createdAt": "2026-07-01T04:34:36.596Z"
+    },
+    {
+      "_id": "p3",
+      "title": "Multimedia AI Emergency Triage",
+      "description": "Developed an AI-powered healthcare system that analyzes multimedia data (text, images, and audio) to prioritize emergency patients for faster and more accurate decision-making.",
+      "keyFeatures": [
+        "Multi-modal input handling (symptoms, patient audio transcript, injury photo)",
+        "Prioritization sorting algorithm classifying emergency severity levels",
+        "High-performance medical-BERT text analyzer"
+      ],
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI",
+        "React.js"
+      ],
+      "githubLink": "https://github.com/manas-shrivastav/ai-emergency-triage",
+      "liveDemoLink": "",
+      "image": "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=800&q=80",
+      "isFeatured": false,
+      "createdAt": "2026-07-01T04:34:26.596Z"
+    },
+    {
+      "_id": "p4",
+      "title": "Student Aadhaar & DBT Awareness",
+      "description": "Created awareness content explaining the difference between Aadhaar Linked Accounts and Direct Benefit Transfer (DBT) and educated students about Aadhaar-seeded bank accounts.",
+      "keyFeatures": [
+        "Interactive informational matrices mapping UIDAI procedures",
+        "Simplified multi-lingual PDF manuals ready for student download",
+        "Account mapping status checker form emulator"
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Python (Status Scraper)"
+      ],
+      "githubLink": "https://github.com/manas-shrivastav/dbt-awareness",
+      "liveDemoLink": "https://dbt-awareness.netlify.app",
+      "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=80",
+      "isFeatured": false,
+      "createdAt": "2026-07-01T04:34:16.596Z"
+    }
+  ],
+  "certificates": [
+    {
+      "_id": "c1",
+      "title": "AI Practitioner: Ready to Use AI",
+      "issuer": "IBM",
+      "issueDate": "June 2025",
+      "credentialUrl": "https://www.credly.com",
+      "image": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "_id": "c2",
+      "title": "Python for Beginners",
+      "issuer": "SkillUp by Simplilearn",
+      "issueDate": "March 2025",
+      "credentialUrl": "https://www.simplilearn.com",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "_id": "c3",
+      "title": "Introduction to Cyber Security",
+      "issuer": "SkillUp by Simplilearn",
+      "issueDate": "April 2025",
+      "credentialUrl": "https://www.simplilearn.com",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "_id": "c4",
+      "title": "Google Analytics Certification",
+      "issuer": "Google",
+      "issueDate": "February 2025",
+      "credentialUrl": "https://skillshop.exceedlms.com",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "skills": [
+    {
+      "_id": "s1",
+      "name": "Python Programming",
+      "category": "Programming Languages",
+      "percentageLevel": 90
+    },
+    {
+      "_id": "s2",
+      "name": "Learning DSA with Python",
+      "category": "Programming Languages",
+      "percentageLevel": 75
+    },
+    {
+      "_id": "s3",
+      "name": "C Programming Language",
+      "category": "Programming Languages",
+      "percentageLevel": 80
+    },
+    {
+      "_id": "s4",
+      "name": "Problem Solving",
+      "category": "Programming Languages",
+      "percentageLevel": 85
+    },
+    {
+      "_id": "s5",
+      "name": "HTML5 / CSS3",
+      "category": "Web Development",
+      "percentageLevel": 95
+    },
+    {
+      "_id": "s6",
+      "name": "JavaScript (Learning)",
+      "category": "Web Development",
+      "percentageLevel": 65
+    },
+    {
+      "_id": "s7",
+      "name": "Responsive Web Design",
+      "category": "Web Development",
+      "percentageLevel": 90
+    },
+    {
+      "_id": "s8",
+      "name": "Git & GitHub",
+      "category": "Tools & Productivity",
+      "percentageLevel": 80
+    },
+    {
+      "_id": "s9",
+      "name": "VS Code Editor",
+      "category": "Tools & Productivity",
+      "percentageLevel": 90
+    },
+    {
+      "_id": "s10",
+      "name": "MS Excel & PowerPoint",
+      "category": "Tools & Productivity",
+      "percentageLevel": 85
+    }
+  ],
+  "messages": [
+    {
+      "_id": "m_1782880486708",
+      "name": "anil shrivastav",
+      "email": "manasvishrivastav52@gmail.com",
+      "subject": "project inquri",
+      "message": "hello manas",
+      "createdAt": "2026-07-01T04:34:46.710Z"
+    },
+    {
+      "_id": "m_1782892024796",
+      "name": "Test SenderTest Sender",
+      "email": "tester@example.com",
+      "subject": "Testing Submission",
+      "message": "Hello Manas, this is a test message to verify the contact form.",
+      "createdAt": "2026-07-01T07:47:04.798Z"
+    },
+    {
+      "_id": "m_1782893036321",
+      "name": "Verification System",
+      "email": "verification@test.com",
+      "subject": "Update Test",
+      "message": "Validating form submission successfully goes to manashrivastav59@gmail.com",
+      "createdAt": "2026-07-01T08:03:56.324Z"
+    },
+    {
+      "_id": "m_1782893317866",
+      "name": "Verification System",
+      "email": "verification@test.com",
+      "subject": "Update Test",
+      "message": "Validating form submission successfully goes to manashrivastav59@gmail.com",
+      "createdAt": "2026-07-01T08:08:37.869Z"
+    },
+    {
+      "_id": "m_1782894548944",
+      "name": "Verification System",
+      "email": "verification@test.com",
+      "subject": "Authentication Verified",
+      "message": "Validating form submission and successful Nodemailer login forwarding.",
+      "createdAt": "2026-07-01T08:29:08.946Z"
+    },
+    {
+      "_id": "m_1782894778325",
+      "name": "Verification System 2",
+      "email": "verification2@test.com",
+      "subject": "Authentication Verified 2",
+      "message": "Testing dispatch check.",
+      "createdAt": "2026-07-01T08:32:58.335Z"
+    },
+    {
+      "_id": "m_1782896127098",
+      "name": "anil",
+      "email": "manasvishrivastav52@gmail.com",
+      "subject": "Testing Submission",
+      "message": "helllo manas",
+      "createdAt": "2026-07-01T08:55:27.100Z"
+    }
+  ]
+}
